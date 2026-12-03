@@ -1,0 +1,7 @@
+{
+  "name": "soundcloud-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small API in front of SoundCloud for the Orpheon SoundCloud catalog",
+  "engines": { "node": ">=20" }
+}
